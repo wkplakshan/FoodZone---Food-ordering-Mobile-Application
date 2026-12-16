@@ -20,6 +20,7 @@ class HomePage extends StatelessWidget{
             child:SingleChildScrollView(
                 child:Column(
                     crossAxisAlignment:CrossAxisAlignment.stretch,
+                    spacing: 11,
                     children:[
                         Container(
                             height:140,
@@ -84,8 +85,160 @@ class HomePage extends StatelessWidget{
                         ),
                         Row(
                             children:[
-                                
+                                Expanded(
+                                  child: Card(
+                                      clipBehavior: Clip.antiAlias,
+                                      elevation:5,
+                                      child: Container(
+                                          padding: EdgeInsets.all(10),
+                                          alignment: Alignment.bottomCenter,
+                                          width:90,
+                                          height:90,
+                                          decoration:BoxDecoration(
+                                              image:DecorationImage(
+                                                  image:AssetImage("assets/burger3.png"),
+                                                  fit:BoxFit.cover
+                                              )
+                                          ),
+                                          child:Text(
+                                            "Burger",
+                                            style:TextStyle(
+                                                  color:Colors.black,
+                                                  fontSize:16,
+                                                  fontWeight:FontWeight.bold
+                                              ),
+                                          )
+                                      ),
+                                  ),
+                                ),
+                                Expanded(
+                                  child: Card(
+                                      clipBehavior: Clip.antiAlias,
+                                      elevation:5,
+                                      child: Container(
+                                          padding: EdgeInsets.all(10),
+                                          alignment: Alignment.bottomCenter,
+                                          width:90,
+                                          height:90,
+                                          decoration:BoxDecoration(
+                                              image:DecorationImage(
+                                                  image:AssetImage("assets/Pizza.png"),
+                                                  fit:BoxFit.cover
+                                              )
+                                          ),
+                                          child:Text(
+                                            "Pizza",
+                                            style:TextStyle(
+                                                  color:Colors.black,
+                                                  fontSize:16,
+                                                  fontWeight:FontWeight.bold
+                                              ),
+                                          )
+                                      ),
+                                  ),
+                                ),
+                                Expanded(
+                                  child: Card(
+                                      clipBehavior: Clip.antiAlias,
+                                      elevation:5,
+                                      child: Container(
+                                          padding: EdgeInsets.all(10),
+                                          alignment: Alignment.bottomCenter,
+                                          width:90,
+                                          height:90,
+                                          decoration:BoxDecoration(
+                                              image:DecorationImage(
+                                                  image:AssetImage("assets/drink.png"),
+                                                  fit:BoxFit.cover
+                                              )
+                                          ),
+                                          child:Text(
+                                            "Drinks",
+                                            style:TextStyle(
+                                                  color:Colors.black,
+                                                  fontSize:16,
+                                                  fontWeight:FontWeight.bold
+                                              ),
+                                          )
+                                      ),
+                                  ),
+                                )
                             ]
+                        ),
+                        Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                                Text(
+                                    "Featured Food",
+                                    style:TextStyle(
+                                        color:Colors.black,
+                                        fontSize:16,
+                                        fontWeight:FontWeight.bold
+                                    ),
+                                    ),
+                                Card(
+                                    clipBehavior: Clip.antiAlias,
+                                    elevation:5,
+                                    child:Row(
+                                        children: [
+                                            Expanded(
+                                                flex: 2,
+                                                child:Image.asset("assets/burger2.png"),
+                                            ),
+                                            Expanded(
+                                                flex:3,
+                                                child:Padding(
+                                                    padding: EdgeInsets.all(10),
+                                                    child:Column(
+                                                        children: [
+                                                            Text(
+                                                                "Classic Chicken Burger",
+                                                                style:TextStyle(
+                                                                    color:Colors.black,
+                                                                    fontSize:16,
+                                                                    fontWeight:FontWeight.bold
+                                                                ),
+                                                            ),
+                                                            Text(
+                                                                "Juicy Chicken Burger with Fresh Ingrediants ",
+                                                                style:TextStyle(
+                                                                    color:Colors.blueGrey,
+                                                                    fontSize:11,
+                                                                ),
+                                                            ),
+                                                            Row(
+                                                                mainAxisAlignment:MainAxisAlignment.spaceBetween,
+                                                                children: [
+                                                                    Text(
+                                                                        "Rs. 1,250",
+                                                                        style:TextStyle(
+                                                                            color:Colors.orange,
+                                                                            fontSize:16,
+                                                                            fontWeight:FontWeight.bold
+                                                                        ),
+
+                                                                    ),
+                                                                    ElevatedButton(
+                                                                        style:ElevatedButton.styleFrom(
+                                                                            backgroundColor: Colors.orange,
+                                                                            foregroundColor: Colors.white
+                                                                        ),
+                                                                        onPressed: (){},
+                                                                        child: Row(children: [
+                                                                            Icon(Icons.shopping_cart),
+                                                                            Text("Add")
+                                                                        ],)
+                                                                    )
+                                                                ],
+                                                            )
+                                                        ],
+                                                    )
+                                                )
+                                            )
+                                        ],
+                                    )
+                                ),
+                            ],
                         )
                     ]
                 )
