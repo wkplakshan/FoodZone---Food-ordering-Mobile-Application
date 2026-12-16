@@ -190,6 +190,7 @@ class HomePage extends StatelessWidget{
                                                 child:Padding(
                                                     padding: EdgeInsets.all(10),
                                                     child:Column(
+                                                        spacing: 5,
                                                         children: [
                                                             Text(
                                                                 "Classic Chicken Burger",
